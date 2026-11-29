@@ -7,6 +7,13 @@ import { defaultGuideLocale, guideEdition, guideLocalesForTopic, guidePath, guid
 import { LanguageSwitcher } from './language-switcher';
 import { SiteFooter, SiteHeader } from './site-content';
 
+const guideShareImage = {
+  url: '/og.png',
+  width: 1200,
+  height: 630,
+  alt: 'PartMirror',
+};
+
 export function guideMetadata(locale: string, guide?: Guide): Metadata {
   const { title, description } = guide ?? guideEdition(locale).messages;
   const url = guidePath(locale, guide?.slug);
@@ -20,7 +27,20 @@ export function guideMetadata(locale: string, guide?: Guide): Metadata {
       canonical: url,
       languages: locales.length > 1 ? { ...languages, 'x-default': languages[defaultGuideLocale] } : undefined,
     },
-    openGraph: { title, description, url, type: guide ? 'article' : 'website', siteName: 'PartMirror' },
+    openGraph: {
+      title,
+      description,
+      url,
+      type: guide ? 'article' : 'website',
+      siteName: 'PartMirror',
+      images: [guideShareImage],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [{ url: guideShareImage.url, alt: guideShareImage.alt }],
+    },
   };
 }
 
