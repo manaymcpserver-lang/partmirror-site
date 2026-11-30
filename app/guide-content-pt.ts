@@ -77,6 +77,8 @@ export const guidesPt: Guide[] = [
     slug: 'como-mudar-a-risca-do-cabelo-em-dois-dias',
     title: 'Como experimentar uma risca diferente em dois dias',
     description: 'Usa dois dias para testar uma nova risca, ver como o cabelo assenta e decidir se a mudança vale o esforço.',
+    updatedOn: '2026-11-30',
+    relatedTopics: ['natural', 'side', 'compare'],
     sections: [
       {
         heading: 'Dia 1 — Faz a nova risca e observa como assenta',
@@ -101,6 +103,10 @@ export const guidesPt: Guide[] = [
       {
         question: 'O que posso fazer se o cabelo voltar sempre à risca antiga?',
         answer: 'Começa com uma mudança mais pequena, perto da divisão habitual. Faz a nova risca enquanto arranjas o cabelo e vê se as mechas assentam melhor nessa posição.',
+      },
+      {
+        question: 'Como faço a risca quando tenho um redemoinho?',
+        answer: 'Se estiver junto à testa, começa a risca ao lado do ponto onde o cabelo se separa sozinho. Se estiver no topo da cabeça, deixa a linha acompanhar o redemoinho ou termina-a um pouco antes. Confirma o resultado com um segundo espelho.',
       },
     ],
     sources: [
@@ -179,54 +185,46 @@ export const guidesPt: Guide[] = [
     ],
   },
   {
-    "topic": "natural",
-    "slug": "como-encontrar-a-risca-natural",
-    "title": "Como encontrar a risca natural do cabelo",
-    "description": "Vê onde o cabelo se separa sozinho junto à testa e encontra a risca que se mantém com menos retoques.",
-    "updatedOn": "2026-11-22",
-    "relatedTopics": [
-      "change",
-      "side",
-      "curly"
-    ],
-    "sections": [
+    topic: 'natural',
+    slug: 'como-encontrar-a-risca-natural',
+    title: 'Como encontrar a risca natural do cabelo',
+    description: 'Vê onde o cabelo se separa sozinho junto à testa e percebe como o redemoinho no topo da cabeça influencia a risca.',
+    updatedOn: '2026-11-30',
+    relatedTopics: ['change', 'side', 'curly'],
+    sections: [
       {
-        "heading": "Observa onde o cabelo se separa junto à testa",
-        "paragraphs": [
-          "Comece com o cabelo acabado de lavar ou com a raiz ligeiramente humedecida em redor da madeixa habitual. Retire todos os ganchos e use os dedos para afastar o cabelo da testa. Empurre-o suavemente para a frente e deixe-o cair. Procure o local junto à linha do cabelo onde as raízes começam a separar-se.",
-          "Repita o movimento uma ou duas vezes. Se a mesma abertura continuar a aparecer, trace o primeiro centímetro dessa linha com o dedo e veja onde as raízes querem ir mais para trás. Com caracóis ou espirais, mova o cabelo pela raiz e deixe os comprimentos assentarem em tufos."
-        ]
+        heading: 'Vê onde o cabelo se separa junto à testa',
+        paragraphs: [
+          'Retira as molas e passa os dedos pelo cabelo para o afastar da testa. Empurra-o suavemente para a frente e larga-o. Repara onde começa a separar-se junto à linha do cabelo.',
+          'Se a mesma risca voltar a aparecer, segue-a com um dedo durante alguns centímetros. Se tiveres caracóis, separa o cabelo junto às raízes e deixa as madeixas cair juntas.',
+        ],
       },
       {
-        "heading": "Verifique se o seu estilo habitual está a segurar a parte antiga",
-        "paragraphs": [
-          "Se secar sempre o cabelo no mesmo local, verifique novamente após a lavagem antes de o prender com ganchos ou produto. Deixe-o assentar com a cabeça erguida. Uma linha que permanece visível depois de soltar o cabelo pode ser mais fácil de usar do que uma que fecha assim que o solta.",
-          "Se vir duas aberturas, teste uma de cada vez. Faça uma pequena parte na frente, deixe as raízes secarem e compare a facilidade com que cada lado fica no lugar durante o dia."
-        ]
+        heading: 'Repete o teste depois de lavar o cabelo',
+        paragraphs: [
+          'Se costumas secar o cabelo sempre com a mesma risca, volta a fazer o teste depois da lavagem, antes de usares molas ou produtos de styling. Se aparecerem duas linhas, experimenta uma de cada vez. Vê qual se mantém melhor depois de o cabelo secar.',
+        ],
       },
       {
-        "heading": "Dê espaço ao cabelo para acompanhar o giro da coroa",
-        "paragraphs": [
-          "A linha do cabelo e a coroa podem puxar em diferentes direções. Mantenha a abertura desejada na frente e deixe a linha curvar ou terminar à medida que se aproxima do verticilo. Uma foto logo acima pode ajudá-lo a ver como as duas áreas se ligam."
-        ]
-      }
+        heading: 'Segue a direção do redemoinho no topo da cabeça',
+        paragraphs: [
+          'O cabelo junto à testa pode assentar numa direção diferente da do redemoinho. Começa a risca onde preferires, à frente. Mais atrás, deixa a linha acompanhar o redemoinho ou termina-a um pouco antes. Uma fotografia vista de cima ajuda a confirmar o percurso.',
+        ],
+      },
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "O cabelo pode ter mais do que uma parte natural?",
-        "answer": "Sim. Poderá ver alguns locais onde as raízes se separam facilmente. Experimente cada um e veja qual mantém o formato desejado com menos estilo."
+        question: 'Posso ter mais do que uma risca natural?',
+        answer: 'Sim. As raízes podem separar-se facilmente em vários sítios. Experimenta cada risca e vê qual assenta melhor sem precisares de tantos retoques.',
       },
       {
-        "question": "Devo dividir o cabelo à esquerda ou à direita?",
-        "answer": "Teste os dois lados. Veja qual a linha que fica aberta quando solta o cabelo e qual a direção que dá a varredura ou sustentação desejada."
-      }
+        question: 'Devo fazer a risca do lado esquerdo ou direito?',
+        answer: 'Experimenta os dois lados. Larga o cabelo e repara em que lado a risca se mantém e como as madeixas caem junto ao rosto.',
+      },
     ],
-    "sources": [
-      {
-        "label": "Colega Barbeiro sobre como encontrar uma peça que siga o seu topete",
-        "url": "https://www.fellowbarber.com/blogs/read/use-your-cowlick-to-determine-your-part"
-      }
-    ]
+    sources: [
+      { label: 'Fellow Barber · Como encontrar a risca junto a um redemoinho (em inglês)', url: 'https://www.fellowbarber.com/blogs/read/use-your-cowlick-to-determine-your-part' },
+    ],
   },
   {
     "topic": "curly",
