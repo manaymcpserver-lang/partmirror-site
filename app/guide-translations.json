@@ -11947,14 +11947,14 @@
   "pt-BR": {
     "messages": {
       "title": "Guias para repartir o cabelo",
-      "description": "Aprenda a fazer uma risca reta no meio do cabelo, experimente uma risca lateral ou mude a risca do cabelo com técnicas simples que você pode usar em casa.",
+      "description": "Descubra a risca natural do seu cabelo, experimente uma risca no meio ou de lado e veja como ajustar a linha perto de um redemoinho.",
       "brand": "Guias PartMirror",
       "nav": "Guias de cabelo",
       "questions": "Dúvidas comuns",
       "sources": "Leitura adicional",
-      "more": "Mais guias de divisão de cabelo",
-      "download": "Verifique a divisão do seu cabelo com PartMirror",
-      "downloadText": "Use o guia ao vivo para alinhar a divisão do seu cabelo e, em seguida, compare os looks salvos em um iPhone compatível."
+      "more": "Mais guias sobre como repartir o cabelo",
+      "download": "Confira a risca do seu cabelo com o PartMirror",
+      "downloadText": "Alinhe a risca com a linha de guia ao vivo e compare os penteados salvos em um iPhone compatível."
     },
     "guides": [
       {
@@ -12049,59 +12049,64 @@
       {
         "topic": "change",
         "slug": "how-to-change-your-hair-part",
-        "title": "Como mudar a risca do cabelo",
-        "description": "Experimente uma divisão de cabelo diferente ao longo de dois dias, veja como fica e ajuste a linha em torno de um topete se suas raízes continuarem reabrindo.",
+        "title": "Como mudar a risca do cabelo quando há um redemoinho",
+        "description": "Experimente uma risca no meio ou de lado e aprenda a ajustar a divisão quando o cabelo volta para a linha antiga.",
         "sections": [
           {
-            "heading": "Escolha onde deseja que a nova divisão do cabelo fique",
+            "heading": "Escolha onde a risca vai começar",
             "paragraphs": [
-              "Varra o cabelo para trás suavemente e deixe-o assentar para encontrar a divisão natural do cabelo. Decida se deseja deslocá-lo ligeiramente, passar do meio para o lado ou mudar de lado. Separe o cabelo ao longo da nova linha com o dedo ou a ponta de um pente e veja onde as mechas frontais caem quando você as solta.",
-              "Se a mecha antiga do cabelo continuar reabrindo, umedeça levemente a raiz ali e separe novamente o cabelo. Deixe secar no local. Um clipe solto pode segurar uma seção enquanto ela se ajusta. Se preferir secar, use uma temperatura baixa e direcione o fluxo de ar na direção em que deseja que o cabelo caia."
+              "Penteie o cabelo para trás e solte os fios para ver onde eles se dividem. Comece deslocando a risca um pouco. Use a ponta do dedo ou o cabo fino de um pente e observe como as mechas da frente caem.",
+              "Se a risca antiga voltar, umedeça de leve a raiz ao redor dela e refaça a divisão. Se precisar, prenda as mechas com um grampo até secarem. Se usar secador, escolha uma temperatura baixa e direcione o ar para o lado em que quer que os fios caiam."
             ]
           },
           {
-            "heading": "Experimente duas veiculações em dois dias",
+            "heading": "Compare as duas posições",
             "paragraphs": [
-              "No primeiro dia, siga a abertura natural e tire uma foto depois que o cabelo assentar. No segundo dia, mova ligeiramente a divisão do cabelo em direção à posição desejada. Mantenha a quantidade de produto e o resto da sua rotina de modelagem o mais semelhante possível e depois tire outra foto do mesmo ângulo.",
-              "Compare a aparência de cada um e com que frequência você sentiu vontade de ajustá-lo. Se a segunda posição subir ou se dividir, tente uma mudança menor na próxima vez. Pense nos dois dias como uma forma de comparar colocações. Seu padrão de crescimento permanece o mesmo."
+              "Fotografe a risca habitual e a nova com a mesma luz e do mesmo ângulo. Repare na posição das mechas ao redor do rosto e na frequência com que você precisa ajeitar a linha. Se aparecerem duas divisões, tente uma mudança menor."
             ]
           },
           {
-            "heading": "Trabalhe em torno de um topete",
+            "heading": "Ajuste a linha perto do redemoinho",
             "paragraphs": [
-              "Um topete é uma mancha onde as raízes crescem em uma direção diferente do cabelo próximo. Levante a mecha suavemente, deixe-a assentar e veja onde o cabelo se abre. Se o topete ficar na frente, tente começar a nova divisão do cabelo perto dessa abertura. Se estiver no topo, mantenha seu ponto de partida preferido na linha do cabelo e deixe a parte de trás da divisão do cabelo dobrar em direção à separação natural.",
-              "PartMirror pode ajudá-lo a repetir o mesmo deslocamento e comparar as fotos salvas. Use o guia como referência e veja como o seu cabelo real fica ao redor do topete."
+              "Se o redemoinho fica perto da testa, faça uma risca curta ao lado da divisão natural. Solte os fios e veja se surge outra linha. Se surgir, aproxime a risca nova da divisão natural.",
+              "Se o redemoinho fica no alto da cabeça, comece a risca onde preferir na frente. Deixe a parte de trás acompanhar a direção dos fios ou termine a linha antes do redemoinho. Use a linha do PartMirror para repetir o ponto de partida e confira o restante em um segundo espelho ou numa foto de cima."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "Posso usar uma repartição no meio do cabelo com um topete?",
-            "answer": "Sim. Experimente começar no ponto médio e deixar a curva da linha perto do topete, ou deslocar um pouco a linha onde o cabelo se abre. Verifique como fica a divisão do cabelo finalizada de frente e de cima."
+            "question": "Dá para usar risca no meio com um redemoinho?",
+            "answer": "Sim. Comece no centro, perto da testa, e deixe a linha curvar um pouco ou terminar antes do redemoinho."
           },
           {
-            "question": "Posso treinar meu cabelo para se separar de maneira diferente em dois dias?",
-            "answer": "Você pode testar uma colocação diferente durante dois dias e modelar seu cabelo nela. Um topete reflete a direção do crescimento da raiz, cujo estilo não muda permanentemente."
+            "question": "É possível mudar o sentido de crescimento em dois dias?",
+            "answer": "Em dois dias, você pode comparar o caimento de duas riscas. A direção em que o cabelo cresce na raiz continua a mesma."
           },
           {
-            "question": "Devo separar o cabelo diretamente no topete?",
-            "answer": "Experimente tanto pela abertura natural quanto logo ao lado dela. O local onde o cabelo cai facilmente pode ser diferente entre um topete frontal e uma coroa."
+            "question": "A risca deve passar pelo centro do redemoinho?",
+            "answer": "Teste na linha em que os fios se dividem sozinhos e logo ao lado dela. Escolha a que se mantém melhor quando você solta o cabelo."
           }
         ],
         "sources": [
           {
-            "label": "Guia do estilista Hair.com para mudar a divisão do seu cabelo",
-            "url": "https://www.hair.com/how-to-train-part.html"
+            "label": "L’Oréal Paris Brasil sobre como mudar a risca",
+            "url": "https://www.loreal-paris.com.br/como-mudar-a-risca-do-cabelo-de-lugar-confira-truques-para-repartir-o-cabelo-de-maneira-diferente"
           },
           {
-            "label": "Guia do colega barbeiro para separar um topete",
+            "label": "Fellow Barber sobre a risca perto de um redemoinho (em inglês)",
             "url": "https://www.fellowbarber.com/blogs/read/use-your-cowlick-to-determine-your-part"
           },
           {
-            "label": "Dicas de cuidados com os cabelos da Academia Americana de Dermatologia",
+            "label": "Dicas da Academia Americana de Dermatologia (em inglês)",
             "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips"
           }
-        ]
+        ],
+        "relatedTopics": [
+          "natural",
+          "side",
+          "compare"
+        ],
+        "updatedOn": "2026-11-30"
       },
       {
         "topic": "compare",
@@ -12190,9 +12195,9 @@
       {
         "topic": "natural",
         "slug": "how-to-find-your-natural-hair-part",
-        "title": "Como encontrar a divisão natural do cabelo",
-        "description": "Veja onde seu cabelo se separa naturalmente perto da testa. Faça um teste rápido para encontrar a linha de divisão do cabelo que permanece no lugar com menos penteado.",
-        "updatedOn": "2026-11-22",
+        "title": "Como encontrar a risca natural do cabelo",
+        "description": "Veja onde o cabelo se divide sozinho perto da testa e descubra como o redemoinho no alto da cabeça influencia a risca.",
+        "updatedOn": "2026-11-30",
         "relatedTopics": [
           "change",
           "side",
@@ -12200,39 +12205,38 @@
         ],
         "sections": [
           {
-            "heading": "Observe onde seu cabelo se separa perto da testa",
+            "heading": "Observe onde o cabelo se divide perto da testa",
             "paragraphs": [
-              "Comece com o cabelo recém-lavado ou com a raiz levemente umedecida ao redor da mecha habitual. Retire todos os clipes e use os dedos para afastar o cabelo da testa. Empurre-o suavemente para frente e deixe-o cair. Procure o local próximo à linha do cabelo onde as raízes começam a se separar.",
-              "Repita o movimento uma ou duas vezes. Se a mesma abertura continuar aparecendo, trace o primeiro centímetro dessa linha com o dedo e veja onde as raízes querem ir mais para trás. Com cachos ou espirais, mova o cabelo pela raiz e deixe os comprimentos se acomodarem em tufos."
+              "Retire os grampos, penteie o cabelo para trás com os dedos e empurre os fios de leve para a frente. Solte e observe onde o cabelo começa a se dividir sozinho perto da testa.",
+              "Repita o movimento. Se a mesma linha aparecer, siga a risca com a ponta do dedo por alguns centímetros. Se o cabelo for cacheado, mova os fios pela raiz e deixe os cachos caírem juntos."
             ]
           },
           {
-            "heading": "Verifique se o seu estilo habitual está segurando a parte antiga",
+            "heading": "Repita o teste depois de lavar o cabelo",
             "paragraphs": [
-              "Se você sempre seca o cabelo no mesmo lugar, verifique novamente após a lavagem antes de prendê-lo com presilhas ou produto. Deixe-o assentar com a cabeça erguida. Uma linha que permanece visível depois que você solta o cabelo pode ser mais fácil de usar do que uma que fecha assim que você solta.",
-              "Se você vir duas aberturas, teste uma de cada vez. Faça uma pequena parte na frente, deixe as raízes secarem e compare a facilidade com que cada lado fica no lugar durante o dia."
+              "Se você sempre seca o cabelo com a mesma risca, repita o teste depois de lavar e antes de usar grampos ou finalizadores. Se aparecerem duas linhas, experimente uma de cada vez e veja qual se mantém melhor depois que as raízes secam."
             ]
           },
           {
-            "heading": "Dê espaço ao cabelo para seguir o giro da coroa",
+            "heading": "Veja como a risca fica perto do redemoinho",
             "paragraphs": [
-              "A linha do cabelo e a coroa podem puxar em direções diferentes. Mantenha a abertura desejada na frente e deixe a linha se curvar ou terminar conforme você se aproxima do verticilo. Uma foto logo acima pode ajudá-lo a ver como as duas áreas se conectam."
+              "Os fios podem cair em direções diferentes perto da testa e no alto da cabeça. Comece a risca no ponto de que você gosta na frente e deixe a linha acompanhar o redemoinho ou terminar antes dele. Uma foto de cima ajuda a ver o trajeto."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "O cabelo pode ter mais de uma parte natural?",
-            "answer": "Sim. Você poderá ver alguns lugares onde as raízes se separam facilmente. Experimente cada um e veja qual mantém o formato desejado com menos estilo."
+            "question": "É possível ter mais de uma risca natural?",
+            "answer": "Sim. O cabelo pode se dividir com facilidade em mais de um ponto. Teste cada linha e veja qual fica do jeito que você quer com menos retoques."
           },
           {
-            "question": "Devo dividir meu cabelo à esquerda ou à direita?",
-            "answer": "Teste os dois lados. Veja qual linha fica aberta quando você solta o cabelo e qual direção dá a varredura ou sustentação desejada."
+            "question": "Devo repartir o cabelo para a esquerda ou para a direita?",
+            "answer": "Experimente os dois lados. Solte os fios e observe qual linha se mantém e como as mechas caem ao redor do rosto."
           }
         ],
         "sources": [
           {
-            "label": "Colega Barbeiro sobre como encontrar uma peça que siga seu topete",
+            "label": "Fellow Barber sobre a risca perto de um redemoinho (em inglês)",
             "url": "https://www.fellowbarber.com/blogs/read/use-your-cowlick-to-determine-your-part"
           }
         ]
