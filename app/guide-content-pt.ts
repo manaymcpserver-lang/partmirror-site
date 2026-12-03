@@ -328,4 +328,54 @@ export const guidesPt: Guide[] = [
       "middle"
     ]
   },
+  {
+    "topic": "zigzag",
+    "updatedOn": "2026-12-03",
+    "showAppDownload": false,
+    "relatedTopics": [
+      "middle",
+      "side",
+      "curly"
+    ],
+    "slug": "como-fazer-uma-risca-em-ziguezague",
+    "title": "Como fazer uma risca em ziguezague no cabelo",
+    "description": "Faz uma risca em ziguezague com um pente de cabo fino. Alterna o sentido de cada traço e mantém o desenho visível ao apanhar o cabelo.",
+    "sections": [
+      {
+        "heading": "Escolhe o ponto de partida junto à testa",
+        "paragraphs": [
+          "Prepara um espelho, um pente com um cabo fino de ponta lisa e duas molas. Começa no ponto onde costumarias fazer a risca ao meio ou ao lado. Na primeira tentativa, faz dois ou três traços largos à frente. Uma risca curta é fácil de verificar e resulta bem com o cabelo solto ou num rabo de cavalo baixo."
+        ]
+      },
+      {
+        "heading": "Muda a direção do pente em cada canto",
+        "paragraphs": [
+          "Com a ponta do cabo, traça uma linha curta na diagonal em direção ao topo da cabeça. Marca o ponto onde termina com um dedo e afasta o cabelo que já separaste. A partir desse ponto, traça outra diagonal para o lado oposto. Começa sempre o próximo traço onde acabou o anterior.",
+          "A cada mudança de direção, coloca a madeixa triangular do lado onde nasce. Se o cabelo tapar o traço seguinte, prende a zona já separada com uma mola. No fim, retira as molas e afasta os fios que ficaram por cima dos cantos."
+        ]
+      },
+      {
+        "heading": "Mantém o desenho ao pentear os caracóis",
+        "paragraphs": [
+          "Desembaraça o cabelo e faz a risca com as raízes ligeiramente húmidas. Faz cantos mais largos para manter os caracóis inteiros. Para um coque ou um rabo de cavalo, junta o cabelo com as mãos e verifica a risca antes de o prender. Se alguma madeixa tapar um canto, corrige apenas esse troço."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Porque desaparece o ziguezague quando apanho o cabelo?",
+        "answer": "Uma madeixa pode ter passado por cima de um canto ao juntares o cabelo. Solta o cabelo, volta a abrir esse trecho e afasta a madeixa antes de o prenderes outra vez."
+      },
+      {
+        "question": "Posso fazer uma risca em ziguezague sem pente?",
+        "answer": "Sim. Usa a ponta do dedo para separar madeixas mais largas. Alterna a direção de cada traço. Um pente de cabo fino ajuda a definir melhor os cantos."
+      }
+    ],
+    "sources": [
+      {
+        "label": "L’Oréal Paris · Como fazer uma risca em ziguezague (em inglês)",
+        "url": "https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/zigzag-part-hairstyle"
+      }
+    ]
+  },
 ];
