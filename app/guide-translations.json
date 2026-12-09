@@ -4234,6 +4234,56 @@
           "curly",
           "middle"
         ]
+      },
+      {
+        "topic": "zigzag",
+        "slug": "nain-teet-siksak-jakauksen",
+        "title": "Näin teet siksak-jakauksen",
+        "description": "Tee siksak-jakaus piikkikammalla. Katso, miten vaihdat suuntaa ja pidät kuvion näkyvissä kiharassa tai kiinni sidotussa tukassa.",
+        "sources": [
+          {
+            "label": "L’Oréal Paris: ohje siksak-jakaukseen (englanniksi)",
+            "url": "https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/zigzag-part-hairstyle"
+          }
+        ],
+        "updatedOn": "2026-12-09",
+        "showAppDownload": false,
+        "relatedTopics": [
+          "middle",
+          "side",
+          "curly"
+        ],
+        "sections": [
+          {
+            "heading": "Aloita hiusrajalta lyhyellä jakauksella",
+            "paragraphs": [
+              "Ota esiin peili, sileäkärkinen piikkikampa ja kaksi hiusklipsiä. Aloita kohdasta, johon yleensä teet keski- tai sivujakauksen. Kokeile ensin kahta tai kolmea leveää mutkaa otsan yläpuolella, jotta näet jokaisen käännöksen peilistä."
+            ]
+          },
+          {
+            "heading": "Vaihda kamman suuntaa jokaisessa kulmassa",
+            "paragraphs": [
+              "Vedä kamman kärjellä lyhyt viiva viistosti taaksepäin toiselle puolelle. Pidä sormi viivan päässä ja siirrä erotetut hiukset sivuun. Vedä samasta kohdasta uusi viiva viistosti taaksepäin vastakkaiselle puolelle. Aloita jokainen veto edellisen päätepisteestä.",
+              "Siirrä kolmiomainen hiusosio sille puolelle, jolta se kasvaa. Jos hiukset peittävät seuraavan kohdan, kiinnitä jo erotettu osio klipsillä. Poista lopuksi klipsit ja siirrä kulmien päälle jääneet hiukset pois jakauksen päältä."
+            ]
+          },
+          {
+            "heading": "Pidä siksak näkyvissä kiharoissa tai ponnarissa",
+            "paragraphs": [
+              "Selvitä takut ja tee jakaus, kun hiukset ovat tyvestä hieman kosteat. Jätä jokainen mutka leveäksi, jotta voit siirtää kokonaisen kiharan kerrallaan. Jos teet nutturan tai poninhännän, kokoa hiukset ensin käsin ja tarkista kulmat ennen kuin laitat hiuslenkin."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Miksi siksak katoaa, kun sidon hiukset kiinni?",
+            "answer": "Yksi suortuva on voinut peittää kulman, kun kokosit hiuksia. Avaa vain se kohta, siirrä suortuva sivuun ja sido hiukset uudelleen."
+          },
+          {
+            "question": "Voiko siksak-jakauksen tehdä ilman kampaa?",
+            "answer": "Voi. Erottele leveämpiä osioita sormenpäällä ja vaihda suuntaa jokaisessa kulmassa. Piikkikammalla saat kulmista terävämmät."
+          }
+        ]
       }
     ]
   },
@@ -11161,6 +11211,56 @@
         "relatedTopics": [
           "curly",
           "middle"
+        ]
+      },
+      {
+        "topic": "zigzag",
+        "slug": "slik-lager-du-sikksakkskill",
+        "title": "Slik lager du sikksakkskill",
+        "description": "Lag sikksakkskill med en spisskam og hold mønsteret synlig i krøller eller når du setter opp håret.",
+        "sources": [
+          {
+            "label": "L’Oréal Paris om å lage sikksakkskill (engelsk)",
+            "url": "https://www.lorealparisusa.com/beauty-magazine/hair-style/hairstyle-trends/zigzag-part-hairstyle"
+          }
+        ],
+        "updatedOn": "2026-12-09",
+        "showAppDownload": false,
+        "relatedTopics": [
+          "middle",
+          "side",
+          "curly"
+        ],
+        "sections": [
+          {
+            "heading": "Begynn med en kort skill ved hårfestet",
+            "paragraphs": [
+              "Finn fram et speil, en spisskam med glatt spiss og to hårklyper. Begynn der du vanligvis legger midtskillen eller sideskillen. Prøv først to eller tre brede vendinger foran, så du får sett hvert hjørne i speilet."
+            ]
+          },
+          {
+            "heading": "Bytt retning med kammen ved hvert hjørne",
+            "paragraphs": [
+              "Før spissen på kammen skrått bakover til én side. Hold en finger der streken slutter, og legg det delte håret til side. Start på samme punkt og før spissen skrått bakover til motsatt side. Begynn hver nye strek der den forrige sluttet.",
+              "Legg den trekantede hårseksjonen til siden der røttene sitter. Bruk en klype hvis håret dekker neste strek. Ta ut klypene til slutt, og flytt løse hår som har lagt seg over hjørnene."
+            ]
+          },
+          {
+            "heading": "Hold mønsteret synlig i krøller og oppsatt hår",
+            "paragraphs": [
+              "Løs opp floker og lag skillen mens håret er litt fuktig ved røttene. Gjør vendingene bredere, så du kan flytte hele krøller. Hvis du skal lage en knute eller hestehale, samler du håret med hendene og sjekker hjørnene før du setter i strikken."
+            ]
+          }
+        ],
+        "faqs": [
+          {
+            "question": "Hvorfor forsvinner mønsteret når jeg setter opp håret?",
+            "answer": "En lokk kan ha lagt seg over et hjørne da du samlet håret. Åpne bare hjørnet som ble dekket, og legg lokken til side før du setter opp håret igjen."
+          },
+          {
+            "question": "Kan jeg lage sikksakkskill uten kam?",
+            "answer": "Ja. Del håret med fingertuppen, og bytt side ved hver vending. Lag bredere vendinger hvis du synes det er vanskelig å se hjørnene."
+          }
         ]
       }
     ]
