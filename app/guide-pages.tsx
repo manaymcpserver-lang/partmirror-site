@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AppStoreBadge } from './app-store-badge';
-import { localeContent } from './content';
+import { localeContent, siteOrigin } from './content';
 import type { Guide } from './guide-content';
 import { defaultGuideLocale, guideEdition, guideLocalesForTopic, guidePath, guidePathForTopic } from './guide-catalog';
 import { LanguageSwitcher } from './language-switcher';
@@ -100,14 +100,27 @@ export function GuideIndex({ locale }: { locale: string }) {
 
 export function GuideArticle({ locale, guide }: { locale: string; guide: Guide }) {
   const { messages, guides } = guideEdition(locale);
+  const indexPath = guidePath(locale);
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: messages.brand, item: `${siteOrigin}${indexPath}` },
+      { '@type': 'ListItem', position: 2, name: guide.title, item: `${siteOrigin}${guidePath(locale, guide.slug)}` },
+    ],
+  };
   const related = guides.filter((item) =>
     item.topic !== guide.topic && (guide.relatedTopics?.includes(item.topic) ?? true),
   );
   return (
     <GuideFrame locale={locale}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs).replace(/</g, '\\u003c') }}
+      />
       <article className="document-page">
         <header className="document-hero guide-hero">
-          <p className="eyebrow"><Link href={guidePath(locale)}>{messages.brand}</Link></p>
+          <p className="eyebrow"><Link href={indexPath}>{messages.brand}</Link></p>
           <h1>{guide.title}</h1>
           <p>{guide.description}</p>
           <GuideLanguagePicker locale={locale} topic={guide.topic} />
