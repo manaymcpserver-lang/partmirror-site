@@ -1,5 +1,7 @@
 import rawLocales from './site-locales.json';
 
+export const siteOrigin = 'https://partmirror.com';
+
 export type SiteSection = 'home' | 'support' | 'privacy' | 'terms';
 
 export type SiteMessages = Record<string, string>;
@@ -41,7 +43,7 @@ export function sectionPath(locale: string, section: SiteSection): string {
 
 export function languageAlternates(section: SiteSection): Record<string, string> {
   const alternates = Object.fromEntries(
-    supportedLocales.map((locale) => [locale, `https://partmirror.com${sectionPath(locale, section)}`]),
+    supportedLocales.map((locale) => [locale, `${siteOrigin}${sectionPath(locale, section)}`]),
   );
   if (section === 'home') alternates['x-default'] = alternates['en-US'];
   return alternates;
