@@ -13853,15 +13853,15 @@
   },
   "sk": {
     "messages": {
-      "title": "Návody na rozdeľovanie vlasov",
-      "description": "Naučte sa urobiť rovnú čeľusť v strede vlasov, vyskúšajte česanie vlasov na boku alebo zmeňte česanie vlasov pomocou jednoduchých techník, ktoré môžete použiť doma.",
-      "brand": "PartMirror vodítka",
-      "nav": "Vodidlá na delenie vlasov",
-      "questions": "Bežné otázky",
+      "title": "Cestička vo vlasoch: návody na úpravu",
+      "description": "Naučte sa, ako si urobiť rovnú cestičku v strede alebo cestičku nabok, nájsť prirodzenú cestičku a rozdeliť vlasy na zapletanie.",
+      "brand": "Návody PartMirror",
+      "nav": "Cestička vo vlasoch",
+      "questions": "Časté otázky",
       "sources": "Ďalšie čítanie",
-      "more": "Viac vodidiel na česanie vlasov",
-      "download": "Skontrolujte si rozčesávanie vlasov pomocou PartMirror",
-      "downloadText": "Použite živého sprievodcu na zoradenie účesu a potom porovnajte uložené vzhľady na kompatibilnom iPhone."
+      "more": "Ďalšie návody na úpravu vlasov",
+      "download": "Skontrolujte si cestičku s aplikáciou PartMirror",
+      "downloadText": "Na kompatibilnom iPhone si pomocou vodiacej čiary v živom obraze zarovnajte cestičku a potom si porovnajte uložené fotky."
     },
     "guides": [
       {
@@ -14013,43 +14013,52 @@
       {
         "topic": "compare",
         "slug": "middle-part-vs-side-part",
-        "title": "Delenie stredných vlasov vs. cestovanie vlasov na boku: ako si vybrať",
-        "description": "Porovnajte rozdelenie vlasov na strednú, plytkú a hlbokú stranu pomocou vlastného orámovania tváre, smeru korienkov a každodenných preferencií stylingu.",
+        "title": "Cestička v strede alebo nabok? Ako si vybrať",
+        "description": "Vyskúšajte cestičku v strede, mierne nabok aj výraznejšie nabok. Porovnajte, ako vám vlasy rámujú tvár, držia pri korienkoch a sedia pri bežnej úprave.",
         "sections": [
           {
-            "heading": "Porovnajte, ako každá partička vlasov rámuje vašu tvár",
+            "heading": "Vyskúšajte tri polohy cestičky",
             "paragraphs": [
-              "Stredná cestička vlasov umiestni deliacu líniu blízko stredu vašej tváre, pričom časť vlasov často necháva padať na každú stranu. Bočné rozdelenie vlasov posunie viac vlasov na jednu stranu. Vyskúšajte oboje v rovnakej dĺžke a s rovnakým množstvom stylingu a potom sa pozrite, kde vám predné časti pristanú okolo obočia, líc a okuliarov, ak ich nosíte.",
-              "Ak sa vám páči vyváženosť strednej časti vlasov, ale chcete, aby predné časti sedeli trochu inak, skúste malé odsadenie. Ak sa vám páči zametanie vlasov na boku, porovnajte plytké a hlbšie odsadenie. Odfoťte ich rovno a potom skontrolujte, ako vyzerajú, keď sa mierne otočíte."
+              "Najprv urobte cestičku v strede. Od stredu čela veďte špičku hrebeňa smerom k temenu a rozdeľte vlasy na obe strany. Potom cestičku posuňte mierne na jednu stranu a nakoniec ešte o kúsok ďalej. Viac vlasov tak prečešete na opačnú stranu.",
+              "Pri každej polohe nechajte predné pramene voľne padnúť. Pozrite sa spredu aj mierne zboku, kam siahajú pri obočí a lícach a či vám nezavadzajú pri nosení okuliarov."
             ]
           },
           {
-            "heading": "Do rozhodnutia zahrňte štruktúru vlasov a rutinu",
+            "heading": "Sledujte, ako sa vlasy správajú pri korienkoch",
             "paragraphs": [
-              "Pozrite sa, ako vaše korene a vrstvy padajú, keď ich prestanete držať na mieste. Jedna poloha môže fungovať lepšie, keď sušíte vzduchom, zatiaľ čo iná môže byť ľahko nastaviteľná pre štýlový vzhľad. Skontrolujte, či môžete predné diely zastrčiť dozadu, či sa vám páči výška zdvihu a ako často ho musíte počas dňa opravovať."
+              "Keď si vlasy pustíte z rúk, všimnite si, či cestička zostáva na mieste alebo sa pri vlasovom víre vracia do pôvodnej polohy. Ak ju musíte stále upravovať, skúste ju posunúť len o malý kúsok od prirodzenej cestičky.",
+              "Ak si vlasy bežne nechávate voľne uschnúť, porovnajte výsledky po uschnutí. Ak ich nosíte za uchom alebo zopnuté, vyskúšajte každú cestičku aj takto."
             ]
           },
           {
-            "heading": "Urobte porovnanie ľahko opakovateľné",
+            "heading": "Porovnajte si fotografie",
             "paragraphs": [
-              "Použite strednú, ľavú a pravú vodiacu lištu PartMirror ako referenciu pri vytváraní skutočných participácií vlasov. Uložte fotografiu každého výsledku a prezrite si uložené vzhľady spolu. Zachyťte ich v rovnakom svetle a v rovnakej vzdialenosti, takže zmeny v rozčesaní vlasov budú ľahko rozpoznateľné.",
-              "Vyberte si svoj obľúbený spôsob, akým najčastejšie nosíte vlasy. Druhý vzhľad si ponechajte ako možnosť, keď chcete iné orámovanie tváre alebo iné množstvo objemu."
+              "Odfoťte každú cestičku pri rovnakom svetle a z rovnakej vzdialenosti. V aplikácii PartMirror môžete použiť stredovú, ľavú alebo pravú vodiacu čiaru ako pomôcku pri česaní a porovnať uložené fotografie.",
+              "Na bežný deň si vyberte polohu, ktorá sa vám páči a drží pri zvyčajnej úprave vlasov. Ďalšiu si môžete nechať na dni, keď chcete zmeniť objem alebo smer predných prameňov."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "Aké delenie vlasov najlepšie vyhovuje tvaru mojej tváre?",
-            "answer": "Tvar tváre vám môže poskytnúť východiskový bod pre experimentovanie. Porovnajte, ako vlasy rámujú vaše vlastné črty a ako padajú od korienkov. Rozdelenie vlasov, ktoré uprednostňujete, sa môže zmeniť podľa vášho strihu, okuliarov alebo stylingu."
+            "question": "Záleží pri výbere na tvare tváre?",
+            "answer": "Môžete sa ním inšpirovať. Pri skúšaní sa pozrite najmä na to, kde vám pramene padajú pri lícach a ako sedia s vaším strihom alebo okuliarmi."
           },
           {
-            "question": "Je delenie vlasov na boku lepšie, ak moje stredné vlasy na strihanie vyzerajú ako ploché?",
-            "answer": "Oplatí sa to vyskúšať. Posunutím časti vlasov môžete zmeniť, koľko zdvihu vidíte pri korienkoch. Mierny posun môže stačiť, najmä ak sa vaše vlasy prirodzene oddeľujú blízko stredu."
+            "question": "Môže cestička nabok pridať vlasom objem?",
+            "answer": "Pri prečesaní vlasov na druhú stranu sa môžu korienky mierne nadvihnúť. Skúste najprv malý posun a porovnajte výsledok, keď vlasy voľne padnú."
           },
           {
-            "question": "Môžem prepínať medzi strednou a bočnou cestičkou pri rovnakom účese?",
-            "answer": "Zvyčajne môžete vyskúšať oboje. Dávajte pozor na to, ako kratšie vrstvy alebo strapce padnú po posunutí linky, pretože kúsky nastrihané pre jedno umiestnenie môžu sedieť inak v inom."
+            "question": "Dá sa cestička meniť aj pri rovnakom strihu?",
+            "answer": "Pri väčšine strihov áno. Po posunutí cestičky skontrolujte, ako leží ofina alebo kratšie pramene pri tvári."
           }
+        ],
+        "updatedOn": "2026-12-12",
+        "relatedTopics": [
+          "middle",
+          "side",
+          "change",
+          "natural",
+          "curly"
         ]
       },
       {
@@ -14250,15 +14259,15 @@
   },
   "sl-SI": {
     "messages": {
-      "title": "Vodniki za ločevanje las",
-      "description": "Naučite se narediti ravno prečo na srednjih laseh, poskusite stransko prečo ali spremenite prečo s preprostimi tehnikami, ki jih lahko uporabljate doma.",
-      "brand": "PartMirror vodniki",
-      "nav": "Vodila za ločevanje las",
+      "title": "Kako narediti prečo v laseh",
+      "description": "Naučite se narediti ravno prečo na sredini ali ob strani, poiskati naravno prečo in razdeliti lase na pramene za kitke.",
+      "brand": "Vodniki PartMirror",
+      "nav": "Preča v laseh",
       "questions": "Pogosta vprašanja",
       "sources": "Dodatno branje",
-      "more": "Več vodnikov za ločevanje las",
-      "download": "Preverite razdelek las z PartMirror",
-      "downloadText": "Uporabite vodnik v živo, da poravnate prečo las, nato pa primerjajte shranjene videze na združljivem iPhone."
+      "more": "Več vodnikov za urejanje preče",
+      "download": "Preverite svojo prečo z aplikacijo PartMirror",
+      "downloadText": "Na združljivem iPhonu si pri ravnanju preče pomagajte z vodilno črto v sliki kamere, nato pa primerjajte shranjene fotografije."
     },
     "guides": [
       {
@@ -14410,43 +14419,52 @@
       {
         "topic": "compare",
         "slug": "middle-part-vs-side-part",
-        "title": "Prečrta na srednjih laseh v primerjavi s prečo na stranskih laseh: kako izbrati",
-        "description": "Primerjajte lasno prečo na sredini, plitvo stran in globoko stransko prečo z uporabo lastnega oblikovanja obraza, smeri korenin in vsakodnevnih stilskih preferenc.",
+        "title": "Preča na sredini ali ob strani? Kako izbrati",
+        "description": "Preizkusite prečo na sredini ter rahlo in izrazito stransko prečo. Poglejte, kako prameni padejo ob obrazu in kako se preča obdrži pri običajnem oblikovanju.",
         "sections": [
           {
-            "heading": "Primerjajte, kako vsaka prečka uokvirja vaš obraz",
+            "heading": "Preizkusite prečo na treh mestih",
             "paragraphs": [
-              "Srednji del las postavi ločilno črto blizu sredine vašega obraza, pri čemer pogosto ostane del, ki pade na vsako stran. Stranska prečka premakne več las na eno stran. Poskusite oboje v enaki dolžini in z enako količino oblikovanja, nato pa poglejte, kje sprednji kosi pristanejo okoli vaših obrvi, lic in očal, če jih nosite.",
-              "Če vam je všeč ravnotežje preče na sredini las, vendar želite, da sprednji deli sedijo nekoliko drugače, poskusite z majhnim zamikom. Če vam je všeč stranska prečka, primerjajte plitko in globljo prečo. Posnemite naravnost vsakega, nato pa preverite, kako izgledajo, ko rahlo obrnete."
+              "Začnite s prečo na sredini. S konico glavnika potegnite od sredine čela proti temenu in počešite lase na obe strani. Nato prečo nekoliko premaknite vstran in poskusite še z večjim zamikom. Pri izrazitejši stranski preči bo več las padlo na nasprotno stran.",
+              "Pri vsaki različici pustite, da sprednji prameni prosto padejo. Poglejte se naravnost in še nekoliko s strani. Opazujte, kam segajo prameni ob obrveh in licih ter ali vas motijo pri nošenju očal."
             ]
           },
           {
-            "heading": "V odločitev vključite strukturo las in rutino",
+            "heading": "Preverite, kako preča drži pri koreninah",
             "paragraphs": [
-              "Poglejte, kako vaše korenine in plasti padejo, ko jih nehate držati na mestu. En položaj bo morda deloval bolje, ko ga sušite na zraku, medtem ko bo drugega enostavno nastaviti za stiliziran videz. Preverite, ali lahko sprednje dele zataknete nazaj, ali vam je všeč višina dviga in kako pogosto jih morate čez dan popraviti."
+              "Ko spustite lase, opazujte, ali ostanejo na mestu ali se pri lasnem vrtincu znova razdelijo po naravni preči. Če morate pramene večkrat popraviti, poskusite z manjšim zamikom.",
+              "Če lase običajno sušite na zraku, jih primerjajte, ko so suhi. Če jih nosite za ušesi ali spete, preizkusite vsako prečo tudi tako."
             ]
           },
           {
-            "heading": "Naj bo primerjava enostavna za ponovitev",
+            "heading": "Fotografirajte vsako različico",
             "paragraphs": [
-              "Uporabite sredinska, leva in desna vodila PartMirror kot reference, medtem ko delate dejanske prečke za lase. Shranite fotografijo vsakega rezultata in si skupaj oglejte shranjene videze. Posnemite jih pri enaki svetlobi in na enaki razdalji, tako da bodo spremembe v razdelku las zlahka opazne.",
-              "Izberite najljubšega glede na to, kako najpogosteje nosite lase. Ohranite drugi videz kot možnost, ko želite drugačno uokvirjanje obraza ali drugačno količino glasnosti."
+              "Vsako prečo fotografirajte pri isti svetlobi in z enake razdalje. V aplikaciji PartMirror si lahko pomagate s sredinsko, levo ali desno vodilno črto in primerjate shranjene fotografije.",
+              "Za vsak dan izberite prečo, ki vam je všeč in se obdrži pri vaši običajni pričeski. Drugo različico lahko uporabite, ko si želite drugačnega volumna ali drugačne lege pramenov ob obrazu."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "Kateri lasni razdelek je najboljši za mojo obliko obraza?",
-            "answer": "Oblika obraza vam lahko da izhodišče za eksperimentiranje. Primerjajte, kako lasje oblikujejo vaše poteze in kako padajo od korenin. Razdelitev las, ki jo imate najraje, se lahko spremeni glede na vašo striženje, očala ali rutino oblikovanja."
+            "question": "Ali je pri izbiri pomembna oblika obraza?",
+            "answer": "Lahko vam služi kot izhodišče. Pri preizkusu opazujte, kako prameni padejo ob licih in kako se preča ujema z vašo pričesko ali očali."
           },
           {
-            "question": "Ali je stranska prečka boljša, če je moja prečka na srednjih laseh videti ravna?",
-            "answer": "Vredno je poskusiti. Premikanje lasne pregrade lahko spremeni, koliko dviga opazite pri koreninah. Morda bo dovolj rahel premik, še posebej, če so vaši lasje naravno ločeni blizu sredine."
+            "question": "Ali lahko stranska preča doda volumen?",
+            "answer": "Ko lase počešete v drugo smer, se lahko pri koreninah nekoliko dvignejo. Začnite z majhnim zamikom in primerjajte, kako lasje ležijo, ko jih spustite."
           },
           {
-            "question": "Ali lahko pri isti frizuri preklapljam med srednjim in stranskim razdelkom?",
-            "answer": "Običajno lahko poskusite oboje. Bodite pozorni na to, kako krajši sloji ali resice padejo, ko premaknete črto, saj lahko kosi, odrezani za eno postavitev, drugače ležijo v drugi."
+            "question": "Ali lahko pri istem striženju nosim obe preči?",
+            "answer": "Pri večini pričesk lahko poskusite obe. Ko prečo premaknete, preverite, kam padejo frufru in krajši prameni ob obrazu."
           }
+        ],
+        "updatedOn": "2026-12-12",
+        "relatedTopics": [
+          "middle",
+          "side",
+          "change",
+          "natural",
+          "curly"
         ]
       },
       {
