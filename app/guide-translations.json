@@ -6775,15 +6775,15 @@
   },
   "hu": {
     "messages": {
-      "title": "Hajvágási útmutatók",
-      "description": "Tanuljon meg egy egyenes középső hajelválasztást, próbálja ki az oldalsó hajelválasztást, vagy változtassa meg a haját egyszerű technikákkal, amelyeket otthon is használhat.",
-      "brand": "PartMirror útmutatók",
-      "nav": "Hajleválasztási útmutatók",
+      "title": "Hajválaszték készítése otthon",
+      "description": "Készíts közép- vagy oldalválasztékot, találd meg a természetes hajválasztékodat, vagy oszd tincsekre a hajad fonáshoz.",
+      "brand": "PartMirror-útmutatók",
+      "nav": "Hajválaszték",
       "questions": "Gyakori kérdések",
       "sources": "További olvasmányok",
-      "more": "További hajleválasztási útmutatók",
-      "download": "Ellenőrizze a hajválást a következővel: PartMirror",
-      "downloadText": "Használja az élő útmutatót a haj elválásának összeállításához, majd hasonlítsa össze a mentett megjelenéseket egy kompatibilis iPhone készüléken."
+      "more": "További útmutatók a haj elválasztásához",
+      "download": "Ellenőrizd a hajválasztékod a PartMirrorral",
+      "downloadText": "Kompatibilis iPhone-on igazítsd a választékot a kamerakép vezetővonalához, majd hasonlítsd össze a mentett fotókat."
     },
     "guides": [
       {
@@ -6837,42 +6837,50 @@
       {
         "topic": "side",
         "slug": "how-to-do-a-side-part",
-        "title": "Hogyan készítsünk oldalsó vagy mély oldalsó hajvágást",
-        "description": "Keresse meg a kiindulási pontot az oldalsó hajelválasztáshoz, próbálja ki mindkét oldalt, és döntse el, milyen mélyre szeretné a haj elválását.",
+        "title": "Így készíts oldalválasztékot a hajadban",
+        "description": "Próbálj ki egy enyhén oldalra húzott vagy egy mélyebb oldalválasztékot. Nézd meg, melyik oldalon fekszik jobban a hajad, és húzd meg a vonalat fésűvel.",
         "sections": [
           {
-            "heading": "Ellenőrizze, melyik oldalra esik a haja",
+            "heading": "Keresd meg, hol válik szét magától a hajad",
             "paragraphs": [
-              "Óvatosan söpörje hátra a haja elejét, és hagyja leülepedni. Figyelje meg, hol válnak el a gyökerek, és melyik irányba esik a nagyobb rész. Először próbáljon meg egy hajvágást a nyílás közelében, majd tesztelje az ellenkező oldalt. A két pozíció eltérően keretezheti az arcát, még akkor is, ha egyformán távol vannak a középponttól."
+              "Fésüld hátra a hajad, majd az ujjaddal finoman told előre a hajtöveknél. Engedd el, és figyeld meg, hol nyílik szét. Ha azt szeretnéd, hogy a választék kevés igazítással is a helyén maradjon, indulj innen."
             ]
           },
           {
-            "heading": "Állítson be egy sekély vagy mély kiindulási pontot",
+            "heading": "Húzd meg a választékot a homlokodtól a fejtető felé",
             "paragraphs": [
-              "Kezdje kissé a középponttól egy sekély oldalsó hajelválasztáshoz. Mélyebb oldalsó hajelválasztás kipróbálásához vigye távolabb a kiindulási pontot egy halánték felé kis lépésekkel. A szemöldök középső vagy külső része segíthet megismételni a kívánt pozíciót. Ellenőrizze, hogy a nagyobb rész kényelmesen fekszik-e a homlokán, és hogy a kisebbik oldal a füle mögé bújhat-e, ha akarja.",
-              "Használja a fésű farkát vagy az ujjbegyét, hogy elválassza a hajvonaltól a korona felé. Az átlós hajelválasztáshoz kezdje távolabb a hajvonaltól, és döntse befelé a vonalat, ahogy visszafelé halad. Ez biztosítja az elülső söprést anélkül, hogy ugyanazt a mély eltolást végezné a feje teljes tetején."
+              "Enyhe oldalválasztékhoz kezdd a vonalat a homlok közepétől kissé balra vagy jobbra. Mélyebb oldalválasztékhoz indulj közelebb a halántékhoz. A fésű hegyével haladj hátrafelé a fejtetőn, majd fésüld szét a hajat a vonal két oldalán.",
+              "Ha a vonalba tincsek lógnak, csak az érintett szakaszt igazítsd meg. A lazább hatásért hátul az ujjaiddal válaszd szét a hajat."
             ]
           },
           {
-            "heading": "Hasonlítsa össze mindkét oldalt a stílus beállítása előtt",
+            "heading": "Próbáld ki a másik oldalon is",
             "paragraphs": [
-              "A PartMirror-ban válassza a Bal vagy a Jobb lehetőséget, majd állítsa be az eltolást, és próbálkozzon az Egyenes vagy Átló lehetőséggel. A vonal lehetőséget ad a tényleges haj szétválasztására. Miután kipróbálta az egyes pozíciókat, készítsen fényképet azonos magasságból és távolságból, hogy összehasonlítsa az alakot és a térfogatot."
+              "Engedd el a tincseket, és nézd meg, merre esik a frufru, mennyire emelkedik meg a haj a töveknél, és visszanyílik-e a választék egy hajforgónál. Ha a mélyebb választék szétnyílik, próbáld meg közelebb húzni a természetes választékhoz.",
+              "A PartMirrorban választhatsz bal vagy jobb oldali vezetővonalat, és állíthatsz a helyzetén. Ha lefotózod a változatokat, tartsd a telefont azonos magasságban, hogy könnyebb legyen összehasonlítani őket."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "A bal vagy a jobb oldal jobb oldalsó hajelválasztáshoz?",
-            "answer": "Próbálja ki a természetes nyílást és az ellenkező oldalt. A természetes nyílás könnyebben megtelepedhet, míg az ellentétes oldal eltérő lendületet vagy látszólagos emelést adhat. Válassza ki a kívánt megjelenést és hangulatot."
+            "question": "Bal vagy jobb oldalra kerüljön a választék?",
+            "answer": "Kezdd azon az oldalon, ahol magától szétnyílik a hajad. Próbáld ki a másik oldalt is, és nézd meg, hol esnek kényelmesebben az arc melletti tincsek."
           },
           {
-            "question": "Mi a különbség az oldalsó és a mély oldalsó hajleválasztás között?",
-            "answer": "A szabályos oldalsó hajelválasztás a középponttól kissé távolabb kezdődik. A mély oldalsó hajelválasztás a halánték felé távolabb kezdődik, így több haj söpör végig azon az oldalon."
+            "question": "Honnan tudom, hogy elég mély az oldalválaszték?",
+            "answer": "Minél közelebb kezded a vonalat a halántékhoz, annál több haj kerül a túloldalra. Kis lépésekben mozdítsd el a vonalat, amíg tetszik, ahogyan a hajad esik."
           },
           {
-            "question": "Hogyan tehetem puhábbá az oldalsó hajvágást?",
-            "answer": "Használja ujjait a haj szétválasztásához, vagy próbáljon meg kisebb eltolást. Ha elöl határozott vonalat, hátul pedig lágyabbat szeretne, használjon fésűt az első szakaszhoz, és fejezze be az ujjaival."
+            "question": "Meg lehet csinálni fésű nélkül?",
+            "answer": "Igen. Az ujjbegyeddel jelöld ki az elülső pontot, majd válaszd szét a tincseket hátrafelé haladva. Ha élesebb vonalat szeretnél, használj hegyes nyelű fésűt."
           }
+        ],
+        "updatedOn": "2026-12-13",
+        "relatedTopics": [
+          "natural",
+          "change",
+          "compare",
+          "curly"
         ]
       },
       {
@@ -13059,15 +13067,15 @@
   },
   "ro": {
     "messages": {
-      "title": "Ghiduri de despărțire a părului",
-      "description": "Învățați să faceți o despărțire dreptă a părului mijlociu, încercați o despărțire laterală sau schimbați despărțirea părului cu tehnici simple pe care le puteți folosi acasă.",
-      "brand": "PartMirror ghiduri",
-      "nav": "Ghiduri de despărțire a părului",
-      "questions": "Întrebări comune",
+      "title": "Cum îți faci cărarea în păr",
+      "description": "Învață să faci o cărare dreaptă pe mijloc sau o cărare într-o parte, să găsești cărarea naturală și să împarți părul pentru împletituri.",
+      "brand": "Ghiduri PartMirror",
+      "nav": "Cărarea în păr",
+      "questions": "Întrebări frecvente",
       "sources": "Lectură suplimentară",
-      "more": "Mai multe ghidaje de despărțire a părului",
-      "download": "Verifică-ți despărțirea părului cu PartMirror",
-      "downloadText": "Folosiți ghidul live pentru a vă alinia despărțirea părului, apoi comparați aspectul salvat pe un iPhone compatibil."
+      "more": "Mai multe ghiduri despre cărarea în păr",
+      "download": "Verifică-ți cărarea cu PartMirror",
+      "downloadText": "Pe un iPhone compatibil, folosește linia de ghidaj din imaginea camerei pentru a verifica poziția cărării, apoi compară fotografiile salvate."
     },
     "guides": [
       {
@@ -13121,42 +13129,50 @@
       {
         "topic": "side",
         "slug": "how-to-do-a-side-part",
-        "title": "Cum să faci o despărțire laterală sau o despărțire profundă",
-        "description": "Găsiți un punct de plecare pentru o despărțire laterală, încercați ambele părți și decideți cât de adâncă doriți să fie despărțirea părului.",
+        "title": "Cum să faci o cărare într-o parte",
+        "description": "Află cum să trasezi o cărare laterală cu pieptenele. Încearcă ambele părți și vezi ce se schimbă când muți cărarea mai aproape de tâmplă.",
         "sections": [
           {
-            "heading": "Verificați spre ce parte îți cade părul",
+            "heading": "Vezi unde se desparte părul în mod natural",
             "paragraphs": [
-              "Măturați ușor partea din față a părului pe spate și lăsați-l să se așeze. Observați unde se separă rădăcinile și în ce direcție cade secțiunea mai mare. Încercați mai întâi o despărțire de păr lângă acea deschidere, apoi testați partea opusă. Cele două poziții îți pot încadra fața diferit chiar și atunci când sunt la fel de departe de centru."
+              "Piaptănă părul spre spate, apoi împinge-l ușor înainte cu degetele, aproape de rădăcini. Dă-i drumul și vezi pe unde se desparte. Dacă vrei o cărare pe care să o aranjezi ușor, începe de acolo."
             ]
           },
           {
-            "heading": "Stabiliți un punct de pornire superficial sau adânc",
+            "heading": "Trasează cărarea dinspre frunte spre creștet",
             "paragraphs": [
-              "Începeți ușor decentrat pentru o despărțire superficială a părului. Pentru a încerca o despărțire mai adâncă a părului, mutați punctul de pornire mai departe spre o tâmplă, în pași mici. Zona mijlocie sau exterioară a sprâncenelor vă poate ajuta să repetați o poziție care vă place. Verificați dacă secțiunea mai mare se așează confortabil peste frunte și dacă partea mai mică se poate ține în spatele urechii dacă doriți.",
-              "Folosiți coada unui pieptene sau vârful degetului pentru a vă separa de linia părului înapoi spre coroană. Pentru o despărțire a părului în diagonală, începeți mai departe de la linia părului și înclinați linia spre interior pe măsură ce se întoarce. Acest lucru vă oferă măturarea în față fără a avea același decalaj adânc pe toată partea superioară a capului."
+              "Pentru o cărare ușor laterală, alege un punct la stânga sau la dreapta centrului frunții. Pentru o cărare mai accentuată, pornește mai aproape de tâmplă. Treci vârful pieptenelui spre creștet și piaptănă șuvițele de o parte și de alta a liniei.",
+              "Dacă peste cărare rămân câteva fire, refă porțiunea respectivă. Pentru un contur mai puțin pronunțat, trasează linia cu pieptenele în față și continuă cu degetele spre creștet."
             ]
           },
           {
-            "heading": "Comparați ambele părți înainte de a seta stilul",
+            "heading": "Compară stânga cu dreapta",
             "paragraphs": [
-              "În PartMirror, alegeți Stânga sau Dreapta, apoi ajustați decalajul și încercați Drept sau Diagonal. Linia vă oferă un loc pentru a începe să vă separați părul real. După ce încercați fiecare poziție, faceți o fotografie de la aceeași înălțime și distanță pentru a compara forma și volumul."
+              "Lasă șuvițele să cadă liber. Uită-te cum se așază bretonul sau șuvițele din jurul feței și dacă părul se desparte din nou la vârtej. Dacă trebuie să-l aranjezi mereu, apropie linia de cărarea naturală.",
+              "În PartMirror poți alege linia de ghidaj din stânga sau din dreapta și îi poți ajusta poziția. Dacă fotografiezi fiecare variantă, ține telefonul la aceeași înălțime ca să le compari mai ușor."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "Este partea stângă sau dreaptă mai bună pentru o despărțire laterală a părului?",
-            "answer": "Încercați deschiderea naturală și partea opusă. O deschidere naturală se poate așeza mai ușor, în timp ce partea opusă vă poate oferi o matură diferită sau o ridicare mai aparentă. Alegeți aspectul și senzația pe care o preferați."
+            "question": "Pe ce parte să fac cărarea?",
+            "answer": "Încearcă mai întâi partea pe care părul se desparte singur. Apoi mută cărarea pe partea cealaltă și vezi unde se așază mai bine șuvițele din față."
           },
           {
-            "question": "Care este diferența dintre o despărțire laterală a părului și o despărțire laterală adâncă a părului?",
-            "answer": "O despărțire laterală obișnuită începe puțin decentrată. O despărțire profundă a părului începe mai departe spre tâmplă, astfel încât mai mult păr trece peste acea parte."
+            "question": "Ce se schimbă când mut cărarea spre tâmplă?",
+            "answer": "Mai mult păr cade pe partea opusă. Mută linia puțin câte puțin până când îți place cum se așază șuvițele."
           },
           {
-            "question": "Cum pot face ca o despărțire laterală să pară mai moale?",
-            "answer": "Folosiți degetele pentru a separa părul sau încercați un offset mai mic. Pentru o linie definită în față și un finisaj mai moale în spate, folosiți un pieptene pentru prima secțiune și terminați cu degetele."
+            "question": "Pot face cărarea fără pieptene?",
+            "answer": "Da. Alege punctul de pornire cu degetul și separă șuvițele spre creștet. Pentru o linie mai precisă, folosește un pieptene cu coadă subțire."
           }
+        ],
+        "updatedOn": "2026-12-13",
+        "relatedTopics": [
+          "natural",
+          "change",
+          "compare",
+          "curly"
         ]
       },
       {
