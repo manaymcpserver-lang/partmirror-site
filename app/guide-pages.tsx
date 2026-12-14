@@ -4,7 +4,6 @@ import { AppStoreBadge } from './app-store-badge';
 import { localeContent, siteOrigin } from './content';
 import type { Guide } from './guide-content';
 import { defaultGuideLocale, guideEdition, guideLocalesForTopic, guidePath, guidePathForTopic } from './guide-catalog';
-import { LanguageSwitcher } from './language-switcher';
 import { SiteFooter, SiteHeader } from './site-content';
 
 const guideShareImage = {
@@ -58,17 +57,30 @@ function GuideFrame({ locale, children }: { locale: string; children: React.Reac
 function GuideLanguagePicker({ locale, topic }: { locale: string; topic?: Guide['topic'] }) {
   const locales = guideLocalesForTopic(topic);
   if (locales.length < 2) return null;
-  const content = localeContent(locale);
+  const { messages } = localeContent(locale);
   return (
-    <div className="guide-language">
-      <LanguageSwitcher
-        currentLocale={locale}
-        label={content.messages.languageLabel}
-        options={locales.map((language) => ({
-          locale: language, language: localeContent(language).language, href: guidePathForTopic(language, topic),
-        }))}
-      />
-    </div>
+    <details className="guide-language">
+      <summary>{messages.languageLabel}</summary>
+      <ul>
+        {locales.map((language) => {
+          const { direction } = localeContent(language);
+          const name = new Intl.DisplayNames(language, { type: 'language', languageDisplay: 'standard' }).of(language);
+          return (
+            <li key={language}>
+              <a
+                href={guidePathForTopic(language, topic)}
+                hrefLang={language}
+                lang={language}
+                dir={direction}
+                aria-current={language === locale ? 'page' : undefined}
+              >
+                {name}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </details>
   );
 }
 
