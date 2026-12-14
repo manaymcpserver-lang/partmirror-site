@@ -173,6 +173,12 @@ h1 { margin: 0; font-size: clamp(58px, 7.2vw, 104px); line-height: 0.91; letter-
 .guide-answer h3 { margin: 0; font-size: 18px; }
 .guide-links { display: grid; gap: 8px; margin-top: 14px; padding-inline-start: 22px; list-style: disc; }
 .guide-links a { text-decoration: underline; text-underline-offset: 3px; }
-.guide-language { display: inline-block; margin-top: 18px; font-size: 15px; }
+.guide-language { margin-top: 18px; font-size: 15px; }
+.guide-language summary { width: fit-content; padding: 10px 14px; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; font-weight: 650; }
+.guide-language ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 4px 12px; margin: 12px 0 0; padding: 0; list-style: none; }
+.guide-language a { display: block; padding: 6px 10px; border-radius: 8px; text-decoration: underline; text-underline-offset: 3px; }
+.guide-language a[aria-current='page'] { font-weight: 750; background: rgba(255,255,255,.65); }
+.guide-language a:hover { background: rgba(255,255,255,.85); }
+.guide-language :is(summary, a):focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
 .guide-download { margin-top: 38px; padding: clamp(20px, 4vw, 32px); border: 1px solid var(--line); border-radius: 20px; background: white; }
 .guide-download .store-badge { margin-top: 18px; }
