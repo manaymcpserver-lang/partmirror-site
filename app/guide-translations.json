@@ -808,63 +808,75 @@
   },
   "ca": {
     "messages": {
-      "title": "Guies de separació del cabell",
-      "description": "Aprèn a fer una separació de cabells llisos, prova una separació lateral o canvia la teva separació de cabells amb tècniques senzilles que pots utilitzar a casa.",
-      "brand": "PartMirror guies",
-      "nav": "Guies de separació del cabell",
-      "questions": "Preguntes habituals",
-      "sources": "Més lectura",
-      "more": "Més guies de separació del cabell",
-      "download": "Comprova el teu cabell amb PartMirror",
-      "downloadText": "Utilitzeu la guia en directe per alinear el vostre cabell i, a continuació, compareu els aspectes desats en un iPhone compatible."
+      "title": "Guies per fer la ratlla als cabells",
+      "description": "Aprèn a fer la ratlla al mig o de costat, a trobar la clenxa natural i a dividir els cabells per fer trenes.",
+      "brand": "Guies de PartMirror",
+      "nav": "La ratlla als cabells",
+      "questions": "Preguntes freqüents",
+      "sources": "Per saber-ne més",
+      "more": "Més guies per fer la ratlla als cabells",
+      "download": "Comprova la ratlla amb PartMirror",
+      "downloadText": "En un iPhone compatible, fes servir la línia de guia a la càmera per comprovar la posició de la ratlla i compara les fotos desades."
     },
     "guides": [
       {
         "topic": "middle",
         "slug": "how-to-part-your-hair-in-the-middle",
-        "title": "Com separar els cabells pel mig",
-        "description": "Fes servir un mirall i una pinta per trobar la teva línia central, fer una separació del cabell mitjà i ajustar-lo a la manera com cau el teu cabell de manera natural.",
+        "title": "Com fer la ratlla al mig dels cabells",
+        "description": "Centra la ratlla amb un mirall i una pinta de cua. Ajusta-la si tens un remolí i aprèn fins on convé allargar-la segons el pentinat.",
         "sections": [
           {
-            "heading": "Trobeu el punt de partida a la línia del cabell",
+            "heading": "Troba el punt de partida al front",
             "paragraphs": [
-              "Enfronteu-vos a un mirall amb el cap a peu. Utilitzeu el punt mitjà entre les celles com a referència visual i, a continuació, mireu directament a la línia del cabell. Si teniu un cim de vídua o una línia del cabell desigual, comproveu la posició contra la cara des de dret abans de comprometre's amb la línia.",
-              "Allunyeu qualsevol serrell de la línia del cabell i comproveu que podeu veure clarament ambdós costats. A PartMirror, trieu Mitjà i mireu on la guia es troba amb la vostra línia de cabell. Podeu moure'l lleugerament si el vostre punt de referència i la separació del cabell natural estan una mica separats."
+              "Mira’t de cara al mirall amb el cap recte i aparta el serrell. Pren el punt entre les celles com a referència i mira just per sobre, on comencen els cabells. Si la línia dels cabells és irregular, comprova de cara que la ratlla quedi centrada abans de fer-la més llarga.",
+              "Amb PartMirror pots triar la guia central de la càmera i ajustar-ne la posició fins que coincideixi amb el punt de partida que vols provar."
             ]
           },
           {
-            "heading": "Separa els cabells de davant a darrere",
+            "heading": "Traça la clenxa cap a la coroneta",
             "paragraphs": [
-              "Amb una pinta de cua, seguiu suaument la línia central des de la línia del cabell cap a la corona. Aixequeu el cabell a cada costat a mesura que aneu i, a continuació, alliseu-lo de la separació del cabell. Per a una línia més suau o rínxols que ja cauen en grups, feu la mateixa separació amb la punta del dit i moveu els grups sencers on pugueu.",
-              "Comproveu des del davant i amb un segon mirall o una foto des d'una mica més amunt. Si una secció creua la separació del cabell, mou aquesta secció per si sola. Una línia curta i clara a la part davantera pot ser tot el que necessiteu per a l'aspecte que voleu."
+              "Fes lliscar la punta del mànec de la pinta des del front cap a la coroneta. Aparta els flocs a banda i banda a mesura que avances. Si tens rínxols agrupats, fes servir la punta del dit i mou els flocs sencers sempre que puguis.",
+              "Comprova la línia una mica des de dalt amb un segon mirall o una foto. Si un floc travessa la ratlla, aparta només aquest floc."
             ]
           },
           {
-            "heading": "Ajusta la separació del cabell mitjà un cop s'hagi posat el cabell",
+            "heading": "Ajusta la ratlla si hi ha un remolí",
             "paragraphs": [
-              "Deixeu caure els dos costats de manera natural i comproveu on s'obre la separació del cabell per si sola. Si la part davantera sembla centrada, però un verticil desvia la línia prop de la corona, podeu deixar que la part posterior segueixi el verticil. Si la part frontal continua dividint-se en dos, proveu de canviar una mica el punt de partida cap a l'obertura més forta."
+              "Deixa caure els cabells i comprova on se separen sols. Si la ratlla queda centrada al davant però es desvia en arribar a un remolí, pots acabar-la just abans del remolí. Si se t’obre una segona ratlla al davant, prova de moure una mica el punt de partida cap a la separació natural."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "¿Una part del cabell mitjà ha d'anar fins a la corona?",
-            "answer": "Trieu la longitud segons l'estil. Una separació de cabell més curta funciona per a molts estils solts, mentre que una línia més llarga ajuda quan necessiteu dues seccions separades per a trenes o trenes."
+            "question": "Cal que la ratlla arribi fins a la coroneta?",
+            "answer": "Amb els cabells deixats anar, sovint n’hi ha prou amb una ratlla curta al davant. Allarga-la si vols separar bé les dues meitats per fer dues trenes o dues cues."
           },
           {
-            "question": "Puc fer una separació de cabell mitjà sense una pinta de cua?",
-            "answer": "Sí. Utilitzeu la punta del dit per traçar la línia i moure suaument el cabell cap a banda i banda. Una pinta de cua és útil quan voleu una línia més definida."
+            "question": "Puc fer la ratlla sense una pinta de cua?",
+            "answer": "Sí. Separa els flocs amb la punta del dit. Si vols una línia molt definida, una pinta amb el mànec fi et facilitarà la feina."
           },
           {
-            "question": "He de separar els cabells humits o secs?",
-            "answer": "Comenceu amb la condició en què el vostre cabell és més fàcil de manejar. Els cabells secs us permeten veure com cau l'estil acabat. Per als cabells arrissats o arrissats, separar les seccions humides i desenredades pot ser més fàcil que raspallar els rínxols secs."
+            "question": "És millor fer la ratlla amb els cabells secs o humits?",
+            "answer": "Amb els cabells secs veuràs de seguida com cau el pentinat. Si els tens arrissats i se t’emboliquen en sec, prova de separar-los humits i desembolicats."
           }
         ],
         "sources": [
           {
+            "label": "Institut d’Estudis Catalans · Definició de clenxa",
+            "url": "https://dcvb.iec.cat/results.asp?word=clenxa"
+          },
+          {
             "label": "Consells per a la cura del cabell arrissat de l'Acadèmia Americana de Dermatologia",
             "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/curly-hair-care"
           }
+        ],
+        "updatedOn": "2026-12-16",
+        "relatedTopics": [
+          "natural",
+          "side",
+          "compare",
+          "curly",
+          "box-braids"
         ]
       },
       {
@@ -7632,63 +7644,75 @@
   },
   "it": {
     "messages": {
-      "title": "Guide per la riga dei capelli",
-      "description": "Impara a fare una riga diritta al centro, prova una riga laterale o cambia la riga con semplici tecniche che puoi utilizzare a casa.",
-      "brand": "PartMirror guide",
-      "nav": "Guide per la separazione dei capelli",
-      "questions": "Domande comuni",
+      "title": "Come fare la riga nei capelli",
+      "description": "Impara a fare la riga in mezzo o di lato, a trovare la riga naturale e a dividere i capelli per le trecce.",
+      "brand": "Guide PartMirror",
+      "nav": "La riga nei capelli",
+      "questions": "Domande frequenti",
       "sources": "Ulteriori letture",
-      "more": "Altre guide per la separazione dei capelli",
+      "more": "Altre guide sulla riga dei capelli",
       "download": "Controlla la riga con PartMirror",
-      "downloadText": "Utilizza la guida live per allineare la riga dei capelli, quindi confronta i look salvati su un iPhone compatibile."
+      "downloadText": "Su un iPhone compatibile, usa la linea guida nella fotocamera per controllare la posizione della riga e confronta le foto salvate."
     },
     "guides": [
       {
         "topic": "middle",
         "slug": "how-to-part-your-hair-in-the-middle",
-        "title": "Come separare i capelli al centro",
-        "description": "Usa uno specchio e un pettine per trovare la linea centrale, fai una riga al centro dei capelli e adattala al modo in cui cadono naturalmente i capelli.",
+        "title": "Come fare la riga in mezzo ai capelli",
+        "description": "Trova il centro con uno specchio, traccia la riga con un pettine a coda e adattala se una vertigine sulla sommità della testa sposta la linea.",
         "sections": [
           {
-            "heading": "Trova il punto di partenza all'attaccatura dei capelli",
+            "heading": "Individua il centro all’attaccatura",
             "paragraphs": [
-              "Affronta uno specchio con la testa all'altezza. Usa il punto medio tra le sopracciglia come riferimento visivo, quindi guarda dritto verso l'attaccatura dei capelli. Se hai il picco della vedova o un'attaccatura irregolare, controlla la posizione contro il tuo viso dal lato dritto prima di impegnarti nella linea.",
-              "Allontanare eventuali frange dall'attaccatura dei capelli e verificare che si possano vedere chiaramente entrambi i lati. In PartMirror, scegli Medio e guarda dove la guida incontra l'attaccatura dei capelli. Puoi spostarlo leggermente se il tuo punto di riferimento e la riga naturale dei capelli sono leggermente distanti."
+              "Mettiti di fronte allo specchio con la testa dritta e scosta la frangia. Parti dal punto tra le sopracciglia e risali con lo sguardo fino all’attaccatura. Se l’attaccatura è irregolare, controlla di fronte come cade la riga prima di allungarla.",
+              "In PartMirror puoi scegliere la guida centrale nella fotocamera e spostarla leggermente per verificare il punto da cui vuoi partire."
             ]
           },
           {
-            "heading": "Separare i capelli dalla parte anteriore a quella posteriore",
+            "heading": "Traccia la riga con un pettine a coda",
             "paragraphs": [
-              "Con un pettine a coda, segui delicatamente la linea centrale dall'attaccatura dei capelli verso la corona. Solleva i capelli da ciascun lato mentre procedi, quindi lisciali lontano dalla riga. Per una linea più morbida o per riccioli che cadono già in ciuffi, fai la stessa separazione con un polpastrello e sposta i ciuffi interi dove puoi.",
-              "Controllare frontalmente e con un secondo specchio o una foto leggermente dall'alto. Se una sezione attraversa la riga dei capelli, spostala da sola. Una linea corta e chiara sul davanti potrebbe essere tutto ciò di cui hai bisogno per ottenere il look che desideri."
+              "Appoggia la punta del manico all’attaccatura e falla scorrere verso la sommità della testa. Accompagna le ciocche sui due lati man mano che procedi. Se i ricci si raggruppano, separa le ciocche con la punta del dito e lasciale intere quando puoi.",
+              "Controlla la linea anche dall’alto con un secondo specchio o una foto. Se una ciocca attraversa la riga, sposta solo quella."
             ]
           },
           {
-            "heading": "Regola la riga centrale una volta che i capelli si sono sistemati",
+            "heading": "Adatta la linea a come cadono i capelli",
             "paragraphs": [
-              "Lascia che entrambi i lati cadano naturalmente e controlla dove la scriminatura si apre da sola. Se la parte anteriore sembra centrata ma una spirale devia la linea vicino alla corona, puoi lasciare che la parte posteriore segua la spirale. Se la parte anteriore continua a dividersi in due, prova a spostare leggermente il punto di partenza verso l'apertura più forte."
+              "Lascia ricadere i capelli su entrambi i lati. Se la riga resta al centro davanti ma una vertigine la devia più indietro, puoi fermarti appena prima della vertigine. Se le ciocche si aprono in due punti sulla fronte, prova ad avvicinare leggermente l’inizio della riga alla separazione naturale."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "La scriminatura media dei capelli deve arrivare fino alla corona?",
-            "answer": "Scegli la lunghezza in base allo stile. Una riga più corta è adatta a molti stili sciolti, mentre una riga più lunga aiuta quando hai bisogno di due sezioni separate per trecce o treccine."
+            "question": "La riga deve arrivare fino alla sommità della testa?",
+            "answer": "Con i capelli sciolti spesso basta una riga corta davanti. Allungala se devi separare bene i due lati per fare due trecce o due codini."
           },
           {
-            "question": "Posso realizzare una scriminatura centrale senza pettine a coda?",
-            "answer": "Sì. Usa la punta del dito per tracciare la linea e spostare delicatamente i capelli su entrambi i lati. Un pettine a coda è utile quando desideri una linea più definita."
+            "question": "Posso fare la riga senza un pettine a coda?",
+            "answer": "Sì. Usa la punta del dito per dividere le ciocche sui due lati. Il manico sottile del pettine aiuta se vuoi una linea più netta."
           },
           {
-            "question": "Devo separare i capelli bagnati o asciutti?",
-            "answer": "Inizia con la condizione in cui i tuoi capelli sono più facili da maneggiare. I capelli asciutti ti permettono di vedere come cade lo stile finito. Per i capelli ricci o crespi, separare le sezioni umide e districate può essere più semplice che spazzolare i ricci asciutti."
+            "question": "Meglio capelli asciutti o umidi?",
+            "answer": "Da asciutti vedi subito come cade la pettinatura. Se hai ricci che si annodano quando sono asciutti, prova a separarli quando sono umidi e districati."
           }
         ],
         "sources": [
           {
+            "label": "The Wom Beauty · Come tracciare la riga in mezzo con il pettine",
+            "url": "https://beauty.thewom.it/capelli/riga-in-mezzo-a-chi-sta-bene"
+          },
+          {
             "label": "Consigli per la cura dei capelli ricci dell'American Academy of Dermatology",
             "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/curly-hair-care"
           }
+        ],
+        "updatedOn": "2026-12-16",
+        "relatedTopics": [
+          "natural",
+          "side",
+          "compare",
+          "curly",
+          "box-braids"
         ]
       },
       {
