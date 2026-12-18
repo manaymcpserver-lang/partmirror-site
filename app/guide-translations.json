@@ -7250,7 +7250,7 @@
       "sources": "Bacaan lebih lanjut",
       "more": "Panduan belahan rambut lainnya",
       "download": "Periksa belahan rambutmu dengan PartMirror",
-      "downloadText": "Gunakan panduan langsung untuk menyejajarkan belahan rambut Anda, lalu bandingkan tampilan tersimpan pada iPhone yang kompatibel."
+      "downloadText": "Gunakan garis panduan di kamera untuk mengecek posisi belahan rambut. Setelah itu, bandingkan foto yang tersimpan di iPhone yang kompatibel."
     },
     "guides": [
       {
@@ -7408,43 +7408,51 @@
       {
         "topic": "compare",
         "slug": "middle-part-vs-side-part",
-        "title": "Belahan rambut tengah vs. belahan rambut samping: cara memilih",
-        "description": "Bandingkan belahan rambut tengah, samping dangkal, dan dalam menggunakan bingkai wajah Anda sendiri, arah akar, dan preferensi gaya sehari-hari.",
+        "title": "Belah tengah atau belah samping? Cara memilihnya",
+        "description": "Coba belah tengah, geser sedikit ke samping, lalu bandingkan dengan belahan yang lebih dekat ke pelipis. Perhatikan jatuhnya poni dan arah tumbuh rambut.",
         "sections": [
           {
-            "heading": "Bandingkan bagaimana setiap belahan rambut membingkai wajah Anda",
+            "heading": "Coba tiga posisi belahan di depan cermin",
             "paragraphs": [
-              "Bagian tengah rambut menempatkan garis pemisah di dekat bagian tengah wajah Anda, sering kali menyisakan satu bagian yang jatuh di setiap sisinya. Belahan rambut samping menggeser lebih banyak rambut ke satu sisi. Cobalah keduanya dengan panjang yang sama dan gaya yang sama, lalu lihat di mana bagian depan berada di sekitar alis, pipi, dan kacamata jika Anda memakainya.",
-              "Jika Anda menyukai keseimbangan belahan rambut bagian tengah tetapi ingin bagian depan terlihat sedikit berbeda, cobalah offset kecil. Jika Anda menyukai sapuan belahan rambut samping, bandingkan offset yang dangkal dan yang lebih dalam. Ambil foto masing-masing secara langsung, lalu periksa tampilannya saat Anda memutarnya sedikit."
+              "Mulai dari belah tengah. Dengan ujung sisir, tarik garis dari tengah garis rambut di dahi ke arah puncak kepala. Coba lagi dengan titik awal yang sedikit bergeser, lalu buat satu belahan yang lebih dekat ke pelipis. Makin ke samping titik awalnya, makin banyak rambut jatuh ke sisi seberang.",
+              "Untuk setiap posisi, lepaskan rambut dan lihat dari depan serta sedikit dari samping. Perhatikan apakah poni menutupi mata atau helaian di sekitar wajah mengganggu saat memakai kacamata."
             ]
           },
           {
-            "heading": "Sertakan tekstur dan rutinitas rambut Anda dalam pengambilan keputusan",
+            "heading": "Perhatikan arah tumbuh rambut",
             "paragraphs": [
-              "Lihatlah bagaimana akar dan lapisanmu rontok begitu kamu berhenti menahannya. Satu posisi mungkin bekerja lebih baik saat Anda mengeringkan udara, sementara posisi lainnya mungkin mudah diatur untuk tampilan yang bergaya. Periksa apakah Anda dapat menyelipkan bagian depan ke belakang, apakah Anda menyukai jumlah pengangkatannya, dan seberapa sering Anda perlu memperbaikinya sepanjang hari."
+              "Setelah menyisir, lepaskan rambut dan lihat apakah belahan tetap di tempatnya atau terbuka lagi di dekat pusaran. Jika sering perlu dirapikan, coba geser garis lebih dekat ke belahan alami.",
+              "Uji dengan cara menata rambut yang biasa kamu pakai. Jika rambut sering kamu selipkan di belakang telinga atau diikat, coba ketiga posisi dengan gaya itu juga."
             ]
           },
           {
-            "heading": "Jadikan perbandingannya mudah untuk diulang",
+            "heading": "Bandingkan foto dalam kondisi yang sama",
             "paragraphs": [
-              "Gunakan panduan Tengah, Kiri, dan Kanan PartMirror sebagai referensi saat membuat belahan rambut sebenarnya. Simpan foto dari setiap hasil dan lihat tampilan yang disimpan bersama-sama. Abadikan keduanya dalam cahaya yang sama dan jarak yang sama sehingga perubahan pada belahan rambut mudah dikenali.",
-              "Pilih favorit cara Anda menata rambut paling sering. Pertahankan tampilan lain sebagai pilihan bila Anda menginginkan pembingkaian wajah yang berbeda atau jumlah volume yang berbeda."
+              "Foto setiap posisi dengan cahaya, jarak, dan sudut yang sama. Di PartMirror, kamu bisa memakai garis panduan tengah, kiri, atau kanan saat membuat belahan, lalu melihat kembali foto yang disimpan.",
+              "Untuk pemakaian sehari-hari, pilih posisi yang kamu suka dan mudah ditata kembali. Simpan satu posisi lain untuk saat kamu ingin mengubah arah jatuhnya poni atau helaian di dekat wajah."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "Belah rambut apa yang paling cocok untuk bentuk wajahku?",
-            "answer": "Bentuk wajah dapat memberi Anda titik awal untuk bereksperimen. Bandingkan bagaimana rambut membingkai fitur Anda dan bagaimana rambut rontok dari akarnya. Bagian rambut yang Anda sukai dapat berubah seiring dengan potongan, kacamata, atau rutinitas penataan rambut Anda."
+            "question": "Apakah bentuk wajah menentukan belahan yang cocok?",
+            "answer": "Gunakan bentuk wajah sebagai titik awal. Saat mencoba, lihat tempat jatuhnya poni dan helaian di sekitar pipi, terutama jika kamu memakai kacamata."
           },
           {
-            "question": "Apakah belahan rambut samping lebih baik jika belahan rambut tengah saya terlihat rata?",
-            "answer": "Patut dicoba. Memindahkan belahan rambut dapat mengubah seberapa besar gaya angkat yang Anda lihat pada akarnya. Sedikit pergeseran mungkin sudah cukup, terutama jika rambut Anda secara alami terpisah di dekat bagian tengah."
+            "question": "Apakah belah samping bisa membuat rambut terlihat lebih bervolume?",
+            "answer": "Menyisir ke arah yang berbeda bisa sedikit mengangkat akar. Mulai dengan menggeser belahan sedikit dan lihat apakah rambut tetap terangkat saat dilepas."
           },
           {
-            "question": "Bisakah saya beralih antara belahan rambut tengah dan samping dengan potongan rambut yang sama?",
-            "answer": "Biasanya Anda bisa mencoba keduanya. Perhatikan bagaimana lapisan atau pinggiran yang lebih pendek jatuh setelah Anda memindahkan garis, karena potongan yang dipotong untuk satu penempatan mungkin berbeda pada penempatan lainnya."
+            "question": "Bisa berganti belahan tanpa potong rambut?",
+            "answer": "Biasanya bisa. Coba geser belahan sedikit dulu dan cek apakah poni atau lapisan pendek masih jatuh di posisi yang nyaman."
           }
+        ],
+        "updatedOn": "2026-12-18",
+        "relatedTopics": [
+          "middle",
+          "side",
+          "natural",
+          "change"
         ]
       },
       {
@@ -10150,11 +10158,11 @@
       "description": "Kenal pasti belahan semula jadi, cuba belahan tengah atau tepi dan pelajari cara membahagikan rambut untuk tocang.",
       "brand": "Panduan PartMirror",
       "nav": "Panduan belahan rambut",
-      "questions": "Soalan biasa",
+      "questions": "Soalan lazim",
       "sources": "Bacaan lanjut",
-      "more": "Lebih banyak panduan berpisah rambut",
-      "download": "Periksa pemisahan rambut anda dengan PartMirror",
-      "downloadText": "Gunakan panduan langsung untuk menyusun pembahagian rambut anda, kemudian bandingkan rupa yang disimpan pada iPhone yang serasi."
+      "more": "Panduan belahan rambut yang lain",
+      "download": "Semak belahan rambut dengan PartMirror",
+      "downloadText": "Gunakan garis panduan pada kamera untuk menyemak kedudukan belahan rambut. Kemudian bandingkan foto yang disimpan pada iPhone yang serasi."
     },
     "guides": [
       {
@@ -10312,43 +10320,51 @@
       {
         "topic": "compare",
         "slug": "middle-part-vs-side-part",
-        "title": "Perpisahan rambut tengah vs perpisahan rambut sisi: cara memilih",
-        "description": "Bandingkan belahan rambut tengah, cetek dan dalam menggunakan bingkai muka anda sendiri, arah akar dan pilihan penggayaan setiap hari.",
+        "title": "Belah tengah atau belah tepi? Cara memilih",
+        "description": "Cuba belahan tengah dan dua kedudukan belahan tepi. Lihat bagaimana rambut jatuh di sekeliling muka dan bagaimana belahan itu kekal apabila digayakan.",
         "sections": [
           {
-            "heading": "Bandingkan cara setiap belahan rambut membingkai muka anda",
+            "heading": "Cuba tiga kedudukan belahan",
             "paragraphs": [
-              "Perpisahan rambut tengah meletakkan garis pemisah berhampiran bahagian tengah muka anda, selalunya meninggalkan bahagian jatuh pada setiap sisi. Perpisahan rambut sebelah mengalihkan lebih banyak rambut ke satu sisi. Cuba kedua-duanya pada panjang yang sama dan dengan jumlah penggayaan yang sama, kemudian lihat di mana bahagian hadapan mendarat di sekitar kening, pipi dan cermin mata anda jika anda memakainya.",
-              "Jika anda suka keseimbangan belahan rambut tengah tetapi mahu bahagian hadapan duduk sedikit berbeza, cuba offset kecil. Jika anda suka sapuan perpisahan rambut sisi, bandingkan offset cetek dan lebih dalam. Ambil gambar lurus setiap satu, kemudian periksa rupa mereka apabila anda menoleh sedikit."
+              "Mulakan dengan belahan tengah. Gunakan hujung sikat untuk membuat garis dari tengah garis rambut di dahi ke arah ubun-ubun. Kemudian alihkan titik mula sedikit ke tepi dan cuba sekali lagi dengan belahan yang lebih dekat dengan pelipis. Lebih banyak rambut akan jatuh ke bahagian bertentangan.",
+              "Lepaskan rambut dan lihat dari hadapan dan sedikit dari sisi. Perhatikan kedudukan rambut di dahi dan pipi serta sama ada helaian rambut mengganggu ketika memakai cermin mata."
             ]
           },
           {
-            "heading": "Sertakan tekstur dan rutin rambut anda dalam keputusan",
+            "heading": "Semak arah rambut di pangkal",
             "paragraphs": [
-              "Lihat bagaimana akar dan lapisan anda jatuh sebaik sahaja anda berhenti menahannya. Satu kedudukan mungkin berfungsi dengan lebih baik apabila anda mengeringkan udara, manakala satu lagi mungkin mudah ditetapkan untuk rupa yang digayakan. Semak sama ada anda boleh menyelitkan bahagian hadapan ke belakang, sama ada anda menyukai jumlah angkat dan kekerapan anda perlu membetulkannya pada siang hari."
+              "Lihat sama ada belahan kekal selepas rambut dilepaskan atau terbuka semula di bahagian pusaran. Jika anda kerap perlu menyikatnya semula, cuba buat belahan lebih dekat dengan belahan semula jadi.",
+              "Uji dengan gaya harian anda. Jika anda biasa menyelitkan rambut di belakang telinga atau mengikatnya, cuba setiap belahan dengan cara itu juga."
             ]
           },
           {
-            "heading": "Jadikan perbandingan mudah untuk diulang",
+            "heading": "Ambil foto untuk dibandingkan",
             "paragraphs": [
-              "Gunakan panduan Tengah, Kiri dan Kanan PartMirror sebagai rujukan semasa membuat pemisahan rambut yang sebenar. Simpan foto setiap hasil dan lihat rupa yang disimpan bersama-sama. Tangkap mereka dalam cahaya yang sama dan pada jarak yang sama supaya perubahan pada perpisahan rambut mudah dikesan.",
-              "Pilih kegemaran untuk cara anda memakai rambut anda paling kerap. Kekalkan rupa yang satu lagi sebagai pilihan apabila anda mahukan bingkai muka yang berbeza atau jumlah volum yang berbeza."
+              "Ambil foto setiap belahan pada jarak dan sudut yang sama dengan pencahayaan yang serupa. Dalam PartMirror, anda boleh menggunakan garis panduan tengah, kiri atau kanan semasa membuat belahan dan melihat semula foto yang disimpan.",
+              "Pilih belahan yang anda suka dan mudah dikemaskan untuk kegunaan harian. Simpan satu lagi pilihan untuk hari anda mahu mengubah arah jatuhnya rambut di sekitar muka."
             ]
           }
         ],
         "faqs": [
           {
-            "question": "Apakah pemisahan rambut yang paling sesuai untuk bentuk muka saya?",
-            "answer": "Bentuk muka boleh memberi anda titik permulaan untuk bereksperimen. Bandingkan cara rambut membingkai ciri anda sendiri dan cara ia jatuh dari akar. Perpisahan rambut yang anda suka mungkin berubah dengan potongan, cermin mata atau rutin penggayaan anda."
+            "question": "Adakah bentuk muka menentukan belahan yang sesuai?",
+            "answer": "Bentuk muka boleh dijadikan panduan awal. Semasa mencuba, lihat di mana rambut jatuh di sekitar pipi dan sama ada ia mengganggu cermin mata."
           },
           {
-            "question": "Adakah pemisahan rambut sisi lebih baik jika perpisahan rambut tengah saya kelihatan rata?",
-            "answer": "Memang patut dicuba. Menggerakkan belahan rambut boleh mengubah berapa banyak daya angkat yang anda lihat pada akarnya. Pergeseran sedikit mungkin sudah mencukupi, terutamanya jika rambut anda secara semula jadi berpisah berhampiran bahagian tengah."
+            "question": "Bolehkah belah tepi membuat rambut nampak lebih penuh?",
+            "answer": "Menyikat rambut ke arah baharu boleh mengangkatnya sedikit di pangkal. Cuba anjakkan belahan sedikit, kemudian lihat hasilnya apabila rambut dilepaskan."
           },
           {
-            "question": "Bolehkah saya bertukar antara belahan rambut tengah dan sisi dengan potongan rambut yang sama?",
-            "answer": "Biasanya anda boleh mencuba kedua-duanya. Perhatikan bagaimana lapisan atau pinggiran yang lebih pendek jatuh selepas anda mengalihkan garisan, kerana kepingan yang dipotong untuk satu peletakan mungkin terletak secara berbeza di tempat yang lain."
+            "question": "Bolehkah saya bertukar belahan dengan potongan rambut yang sama?",
+            "answer": "Selalunya boleh. Alihkan belahan sedikit dahulu dan semak bagaimana rambut yang lebih pendek di bahagian hadapan jatuh."
           }
+        ],
+        "updatedOn": "2026-12-18",
+        "relatedTopics": [
+          "middle",
+          "side",
+          "natural",
+          "change"
         ]
       },
       {
