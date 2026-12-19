@@ -7,6 +7,7 @@ import {
   sectionPath,
   supportedLocales,
 } from '../../content';
+import { EnglishAlias } from '../../english-alias';
 import { SiteContent } from '../../site-content';
 
 const localizedSections = ['support', 'privacy', 'terms'] as const;
@@ -36,7 +37,7 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: sectionPath(locale, section),
-      languages: languageAlternates(section),
+      languages: locale === 'en-US' ? undefined : languageAlternates(section),
     },
   };
 }
@@ -48,5 +49,6 @@ export default async function LocalizedSectionPage({
 }) {
   const { locale, section } = await params;
   if (!isSupportedLocale(locale) || !isLocalizedSection(section)) notFound();
+  if (locale === 'en-US') return <EnglishAlias section={section} />;
   return <SiteContent locale={locale} section={section} />;
 }
